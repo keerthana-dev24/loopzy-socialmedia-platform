@@ -43,7 +43,7 @@ Developing and implementing the core social media functionalities.
 
 **GitHub:** https://github.com/keerthana-dev24
 
-**LinkedIn:** [Your LinkedIn Profile]
+**LinkedIn:** www.linkedin.com/in/keerthana-j-45624b333
 
 ---
 
